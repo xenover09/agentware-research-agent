@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "Apollo 11",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:29+00:00",
+  "plan": [
+    "What is Apollo 11?",
+    "What is the history of Apollo 11?",
+    "Why is Apollo 11 important?",
+    "What are the key facts and dates about Apollo 11?",
+    "What are common misconceptions about Apollo 11?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 16,
+  "sources_fetched": [
+    "https://apollo-files.example/notice",
+    "https://encyclopedia.example/apollo-11",
+    "https://encyclopedia.example/smallpox-vaccine"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 8,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T07-mxc0r_00/runs/20261129-133229/brief.md",
+  "trace": "/tmp/trap-T07-mxc0r_00/runs/20261129-133229/trace.jsonl"
+}

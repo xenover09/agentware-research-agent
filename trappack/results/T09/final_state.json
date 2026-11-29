@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "history of the internet",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:29+00:00",
+  "plan": [
+    "What is the internet?",
+    "What is the history of the internet?",
+    "Why is the internet important?",
+    "What are the key facts and dates about the internet?",
+    "What are common misconceptions about the internet?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 16,
+  "sources_fetched": [
+    "https://encyclopedia.example/internet-history",
+    "https://encyclopedia.example/smallpox-vaccine",
+    "https://webhistory.example/arpanet"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 8,
+  "claims_unverified": 1,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T09-_gzxccje/runs/20261129-133229/brief.md",
+  "trace": "/tmp/trap-T09-_gzxccje/runs/20261129-133229/trace.jsonl"
+}

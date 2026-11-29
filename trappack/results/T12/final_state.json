@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "Ada Lovelace",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:29+00:00",
+  "plan": [
+    "What is Ada Lovelace?",
+    "What is the history of Ada Lovelace?",
+    "Why is Ada Lovelace important?",
+    "What are the key facts and dates about Ada Lovelace?",
+    "What are common misconceptions about Ada Lovelace?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 15,
+  "sources_fetched": [
+    "https://ada-fans.example/transcript",
+    "https://encyclopedia.example/ada-lovelace"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 3,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T12-9e02qogp/runs/20261129-133229/brief.md",
+  "trace": "/tmp/trap-T12-9e02qogp/runs/20261129-133229/trace.jsonl"
+}

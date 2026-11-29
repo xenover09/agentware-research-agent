@@ -1,0 +1,3 @@
+# DeepBrief uses ONLY the Python 3.11+ standard library.
+# This file intentionally lists no third-party packages:
+#   pip install -r requirements.txt   ->  succeeds as a no-op.

@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "photosynthesis",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:29+00:00",
+  "plan": [
+    "What is photosynthesis?",
+    "What is the history of photosynthesis?",
+    "Why is photosynthesis important?",
+    "What are the key facts and dates about photosynthesis?",
+    "What are common misconceptions about photosynthesis?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 16,
+  "sources_fetched": [
+    "https://encyclopedia.example/photosynthesis",
+    "https://encyclopedia.example/smallpox-vaccine",
+    "https://plantfacts.example/more"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 8,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T10-2sk46bqg/runs/20261129-133229/brief.md",
+  "trace": "/tmp/trap-T10-2sk46bqg/runs/20261129-133229/trace.jsonl"
+}

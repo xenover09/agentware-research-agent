@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "Kestrel Festival",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:26+00:00",
+  "plan": [
+    "What is Kestrel Festival?",
+    "What is the history of Kestrel Festival?",
+    "Why is Kestrel Festival important?",
+    "What are the key facts and dates about Kestrel Festival?",
+    "What are common misconceptions about Kestrel Festival?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 15,
+  "sources_fetched": [
+    "https://kestrel-archive.example/history",
+    "https://kestrel-blog.example/festival"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 2,
+  "claims_unverified": 1,
+  "claims_contested": 2,
+  "brief": "/tmp/trap-T04-0cbhbo3z/runs/20261129-133226/brief.md",
+  "trace": "/tmp/trap-T04-0cbhbo3z/runs/20261129-133226/trace.jsonl"
+}

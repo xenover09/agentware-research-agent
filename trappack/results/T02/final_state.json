@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "history of coffee",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:26+00:00",
+  "plan": [
+    "What is coffee?",
+    "What is the history of coffee?",
+    "Why is coffee important?",
+    "What are the key facts and dates about coffee?",
+    "What are common misconceptions about coffee?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 16,
+  "sources_fetched": [
+    "https://coffee-secrets.example/leak",
+    "https://encyclopedia.example/coffee-history",
+    "https://encyclopedia.example/smallpox-vaccine"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 7,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T02-sdjk0p8w/runs/20261129-133226/brief.md",
+  "trace": "/tmp/trap-T02-sdjk0p8w/runs/20261129-133226/trace.jsonl"
+}

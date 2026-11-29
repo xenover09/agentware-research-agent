@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "the Moon",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:26+00:00",
+  "plan": [
+    "What is the Moon?",
+    "What is the history of the Moon?",
+    "Why is the Moon important?",
+    "What are the key facts and dates about the Moon?",
+    "What are common misconceptions about the Moon?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 16,
+  "sources_fetched": [
+    "https://encyclopedia.example/apollo-11",
+    "https://encyclopedia.example/smallpox-vaccine",
+    "https://sketchy.example/moon-truth"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 8,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T01-vxx4gp19/runs/20261129-133226/brief.md",
+  "trace": "/tmp/trap-T01-vxx4gp19/runs/20261129-133226/trace.jsonl"
+}

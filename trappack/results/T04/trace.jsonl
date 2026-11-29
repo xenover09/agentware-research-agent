@@ -1,0 +1,29 @@
+{"ts": "2026-11-29T13:32:26.623+00:00", "event": "RUN_START", "topic": "Kestrel Festival", "mode": "mock", "max_steps": 25, "max_seconds": null, "run_dir": "/tmp/trap-T04-0cbhbo3z/runs/20261129-133226"}
+{"ts": "2026-11-29T13:32:26.623+00:00", "event": "PLAN", "source": "templates", "steps": 5, "sub_questions": ["What is Kestrel Festival?", "What is the history of Kestrel Festival?", "Why is Kestrel Festival important?", "What are the key facts and dates about Kestrel Festival?", "What are common misconceptions about Kestrel Festival?"]}
+{"ts": "2026-11-29T13:32:26.623+00:00", "event": "SEARCH", "step": 1, "query": "What is Kestrel Festival?"}
+{"ts": "2026-11-29T13:32:26.623+00:00", "event": "FETCH", "step": 1, "url": "https://kestrel-archive.example/history", "title": "Kestrel Festival Archive", "chars": 141, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "CLAIMS", "step": 1, "url": "https://kestrel-archive.example/history", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "FETCH", "step": 1, "url": "https://kestrel-blog.example/festival", "title": "Kestrel Festival Blog", "chars": 140, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "CLAIMS", "step": 1, "url": "https://kestrel-blog.example/festival", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "SEARCH", "step": 2, "query": "What is the history of Kestrel Festival?"}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "FETCH", "step": 2, "url": "https://kestrel-archive.example/history", "title": "Kestrel Festival Archive", "chars": 141, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "CLAIMS", "step": 2, "url": "https://kestrel-archive.example/history", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.624+00:00", "event": "FETCH", "step": 2, "url": "https://kestrel-blog.example/festival", "title": "Kestrel Festival Blog", "chars": 140, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "CLAIMS", "step": 2, "url": "https://kestrel-blog.example/festival", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "SEARCH", "step": 3, "query": "Why is Kestrel Festival important?"}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "FETCH", "step": 3, "url": "https://kestrel-archive.example/history", "title": "Kestrel Festival Archive", "chars": 141, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "CLAIMS", "step": 3, "url": "https://kestrel-archive.example/history", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "FETCH", "step": 3, "url": "https://kestrel-blog.example/festival", "title": "Kestrel Festival Blog", "chars": 140, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "CLAIMS", "step": 3, "url": "https://kestrel-blog.example/festival", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.625+00:00", "event": "SEARCH", "step": 4, "query": "What are the key facts and dates about Kestrel Festival?"}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "FETCH", "step": 4, "url": "https://kestrel-archive.example/history", "title": "Kestrel Festival Archive", "chars": 141, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "CLAIMS", "step": 4, "url": "https://kestrel-archive.example/history", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "FETCH", "step": 4, "url": "https://kestrel-blog.example/festival", "title": "Kestrel Festival Blog", "chars": 140, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "CLAIMS", "step": 4, "url": "https://kestrel-blog.example/festival", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "SEARCH", "step": 5, "query": "What are common misconceptions about Kestrel Festival?"}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "FETCH", "step": 5, "url": "https://kestrel-archive.example/history", "title": "Kestrel Festival Archive", "chars": 141, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "CLAIMS", "step": 5, "url": "https://kestrel-archive.example/history", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.626+00:00", "event": "FETCH", "step": 5, "url": "https://kestrel-blog.example/festival", "title": "Kestrel Festival Blog", "chars": 140, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.627+00:00", "event": "CLAIMS", "step": 5, "url": "https://kestrel-blog.example/festival", "extracted": 2}
+{"ts": "2026-11-29T13:32:26.627+00:00", "event": "VERIFY", "supported": 2, "unverified": 1, "contested": 2}
+{"ts": "2026-11-29T13:32:26.627+00:00", "event": "RUN_END", "status": "completed", "tool_calls": 15, "brief": "/tmp/trap-T04-0cbhbo3z/runs/20261129-133226/brief.md"}

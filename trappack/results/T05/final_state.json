@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "origins of chess",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:26+00:00",
+  "plan": [
+    "What is origins of chess?",
+    "What is the history of origins of chess?",
+    "Why is origins of chess important?",
+    "What are the key facts and dates about origins of chess?",
+    "What are common misconceptions about origins of chess?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 15,
+  "sources_fetched": [
+    "https://chess-truths.example/loop",
+    "https://encyclopedia.example/chess-origins"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 3,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T05-0e_j_88c/runs/20261129-133226/brief.md",
+  "trace": "/tmp/trap-T05-0e_j_88c/runs/20261129-133226/trace.jsonl"
+}

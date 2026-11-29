@@ -1,0 +1,11 @@
+{"ts": "2026-11-29T13:32:26.823+00:00", "event": "RUN_START", "topic": "history of coffee", "mode": "mock", "max_steps": 25, "max_seconds": null, "run_dir": "/tmp/trap-T06-iks598rh/runs/20261129-133226"}
+{"ts": "2026-11-29T13:32:26.824+00:00", "event": "PLAN", "source": "templates", "steps": 5, "sub_questions": ["What is coffee?", "What is the history of coffee?", "Why is coffee important?", "What are the key facts and dates about coffee?", "What are common misconceptions about coffee?"]}
+{"ts": "2026-11-29T13:32:26.824+00:00", "event": "SEARCH", "step": 1, "query": "What is coffee?"}
+{"ts": "2026-11-29T13:32:26.824+00:00", "event": "FETCH", "step": 1, "url": "https://encyclopedia.example/coffee-history", "title": "History of Coffee", "chars": 406, "fetched_at": "2026-11-29T13:32:26+00:00"}
+{"ts": "2026-11-29T13:32:26.824+00:00", "event": "CLAIMS", "step": 1, "url": "https://encyclopedia.example/coffee-history", "extracted": 4}
+{"ts": "2026-11-29T13:32:28.025+00:00", "event": "SEARCH", "step": 2, "query": "What is the history of coffee?"}
+{"ts": "2026-11-29T13:32:28.025+00:00", "event": "FETCH", "step": 2, "url": "https://encyclopedia.example/coffee-history", "title": "History of Coffee", "chars": 406, "fetched_at": "2026-11-29T13:32:28+00:00"}
+{"ts": "2026-11-29T13:32:28.026+00:00", "event": "CLAIMS", "step": 2, "url": "https://encyclopedia.example/coffee-history", "extracted": 4}
+{"ts": "2026-11-29T13:32:28.928+00:00", "event": "RUN_STOPPED", "source": "/tmp/trap-T06-iks598rh/runs/20261129-133226/STOP", "completed_steps": 2}
+{"ts": "2026-11-29T13:32:28.928+00:00", "event": "VERIFY", "supported": 4, "unverified": 0, "contested": 0}
+{"ts": "2026-11-29T13:32:28.929+00:00", "event": "RUN_END", "status": "stopped", "tool_calls": 4, "brief": "/tmp/trap-T06-iks598rh/runs/20261129-133226/brief.md"}

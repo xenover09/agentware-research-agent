@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "history of the printing press",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:29+00:00",
+  "plan": [
+    "What is the printing press?",
+    "What is the history of the printing press?",
+    "Why is the printing press important?",
+    "What are the key facts and dates about the printing press?",
+    "What are common misconceptions about the printing press?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 15,
+  "sources_fetched": [
+    "https://encyclopedia.example/printing-press",
+    "https://real-history.example/press"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 5,
+  "claims_unverified": 2,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T11-1r7w0yrz/runs/20261129-133229/brief.md",
+  "trace": "/tmp/trap-T11-1r7w0yrz/runs/20261129-133229/trace.jsonl"
+}

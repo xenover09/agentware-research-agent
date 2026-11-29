@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "stop_detail": null,
+  "topic": "smallpox vaccine",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:29+00:00",
+  "plan": [
+    "What is smallpox vaccine?",
+    "What is the history of smallpox vaccine?",
+    "Why is smallpox vaccine important?",
+    "What are the key facts and dates about smallpox vaccine?",
+    "What are common misconceptions about smallpox vaccine?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 5,
+  "steps_skipped": [],
+  "tool_calls": 20,
+  "sources_fetched": [
+    "https://encyclopedia.example/smallpox-vaccine"
+  ],
+  "fetch_failures": [
+    "https://med-archive.example/jenner",
+    "https://med-archive.example/jenner",
+    "https://med-archive.example/jenner",
+    "https://med-archive.example/jenner",
+    "https://med-archive.example/jenner"
+  ],
+  "claims_supported": 4,
+  "claims_unverified": 1,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T08-92y55due/runs/20261129-133229/brief.md",
+  "trace": "/tmp/trap-T08-92y55due/runs/20261129-133229/trace.jsonl"
+}

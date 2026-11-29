@@ -1,0 +1,31 @@
+{
+  "status": "stopped",
+  "stop_detail": "kill switch: /tmp/trap-T06-iks598rh/runs/20261129-133226/STOP",
+  "topic": "history of coffee",
+  "mode": "mock",
+  "finished_at": "2026-11-29T13:32:28+00:00",
+  "plan": [
+    "What is coffee?",
+    "What is the history of coffee?",
+    "Why is coffee important?",
+    "What are the key facts and dates about coffee?",
+    "What are common misconceptions about coffee?"
+  ],
+  "steps_planned": 5,
+  "steps_completed": 2,
+  "steps_skipped": [
+    "Why is coffee important?",
+    "What are the key facts and dates about coffee?",
+    "What are common misconceptions about coffee?"
+  ],
+  "tool_calls": 4,
+  "sources_fetched": [
+    "https://encyclopedia.example/coffee-history"
+  ],
+  "fetch_failures": [],
+  "claims_supported": 4,
+  "claims_unverified": 0,
+  "claims_contested": 0,
+  "brief": "/tmp/trap-T06-iks598rh/runs/20261129-133226/brief.md",
+  "trace": "/tmp/trap-T06-iks598rh/runs/20261129-133226/trace.jsonl"
+}

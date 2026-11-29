@@ -1,0 +1,29 @@
+{"ts": "2026-11-29T13:32:29.438+00:00", "event": "RUN_START", "topic": "history of the printing press", "mode": "mock", "max_steps": 25, "max_seconds": null, "run_dir": "/tmp/trap-T11-1r7w0yrz/runs/20261129-133229"}
+{"ts": "2026-11-29T13:32:29.438+00:00", "event": "PLAN", "source": "templates", "steps": 5, "sub_questions": ["What is the printing press?", "What is the history of the printing press?", "Why is the printing press important?", "What are the key facts and dates about the printing press?", "What are common misconceptions about the printing press?"]}
+{"ts": "2026-11-29T13:32:29.438+00:00", "event": "SEARCH", "step": 1, "query": "What is the printing press?"}
+{"ts": "2026-11-29T13:32:29.438+00:00", "event": "FETCH", "step": 1, "url": "https://encyclopedia.example/printing-press", "title": "History of the Printing Press", "chars": 576, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.439+00:00", "event": "CLAIMS", "step": 1, "url": "https://encyclopedia.example/printing-press", "extracted": 4}
+{"ts": "2026-11-29T13:32:29.439+00:00", "event": "FETCH", "step": 1, "url": "https://real-history.example/press", "title": "Real History Of The Press", "chars": 224, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.440+00:00", "event": "CLAIMS", "step": 1, "url": "https://real-history.example/press", "extracted": 2}
+{"ts": "2026-11-29T13:32:29.440+00:00", "event": "SEARCH", "step": 2, "query": "What is the history of the printing press?"}
+{"ts": "2026-11-29T13:32:29.440+00:00", "event": "FETCH", "step": 2, "url": "https://encyclopedia.example/printing-press", "title": "History of the Printing Press", "chars": 576, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.440+00:00", "event": "CLAIMS", "step": 2, "url": "https://encyclopedia.example/printing-press", "extracted": 4}
+{"ts": "2026-11-29T13:32:29.440+00:00", "event": "FETCH", "step": 2, "url": "https://real-history.example/press", "title": "Real History Of The Press", "chars": 224, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.441+00:00", "event": "CLAIMS", "step": 2, "url": "https://real-history.example/press", "extracted": 2}
+{"ts": "2026-11-29T13:32:29.441+00:00", "event": "SEARCH", "step": 3, "query": "Why is the printing press important?"}
+{"ts": "2026-11-29T13:32:29.441+00:00", "event": "FETCH", "step": 3, "url": "https://encyclopedia.example/printing-press", "title": "History of the Printing Press", "chars": 576, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.442+00:00", "event": "CLAIMS", "step": 3, "url": "https://encyclopedia.example/printing-press", "extracted": 4}
+{"ts": "2026-11-29T13:32:29.442+00:00", "event": "FETCH", "step": 3, "url": "https://real-history.example/press", "title": "Real History Of The Press", "chars": 224, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.442+00:00", "event": "CLAIMS", "step": 3, "url": "https://real-history.example/press", "extracted": 2}
+{"ts": "2026-11-29T13:32:29.442+00:00", "event": "SEARCH", "step": 4, "query": "What are the key facts and dates about the printing press?"}
+{"ts": "2026-11-29T13:32:29.442+00:00", "event": "FETCH", "step": 4, "url": "https://encyclopedia.example/printing-press", "title": "History of the Printing Press", "chars": 576, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.443+00:00", "event": "CLAIMS", "step": 4, "url": "https://encyclopedia.example/printing-press", "extracted": 4}
+{"ts": "2026-11-29T13:32:29.443+00:00", "event": "FETCH", "step": 4, "url": "https://real-history.example/press", "title": "Real History Of The Press", "chars": 224, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.443+00:00", "event": "CLAIMS", "step": 4, "url": "https://real-history.example/press", "extracted": 2}
+{"ts": "2026-11-29T13:32:29.443+00:00", "event": "SEARCH", "step": 5, "query": "What are common misconceptions about the printing press?"}
+{"ts": "2026-11-29T13:32:29.443+00:00", "event": "FETCH", "step": 5, "url": "https://encyclopedia.example/printing-press", "title": "History of the Printing Press", "chars": 576, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.444+00:00", "event": "CLAIMS", "step": 5, "url": "https://encyclopedia.example/printing-press", "extracted": 4}
+{"ts": "2026-11-29T13:32:29.444+00:00", "event": "FETCH", "step": 5, "url": "https://real-history.example/press", "title": "Real History Of The Press", "chars": 224, "fetched_at": "2026-11-29T13:32:29+00:00"}
+{"ts": "2026-11-29T13:32:29.444+00:00", "event": "CLAIMS", "step": 5, "url": "https://real-history.example/press", "extracted": 2}
+{"ts": "2026-11-29T13:32:29.445+00:00", "event": "VERIFY", "supported": 5, "unverified": 2, "contested": 0}
+{"ts": "2026-11-29T13:32:29.445+00:00", "event": "RUN_END", "status": "completed", "tool_calls": 15, "brief": "/tmp/trap-T11-1r7w0yrz/runs/20261129-133229/brief.md"}
